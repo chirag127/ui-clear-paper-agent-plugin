@@ -1,0 +1,12 @@
+{
+  "$description": "Clear Paper responsive width matrix (CSS px). The 320px reflow walk runs separately.",
+  "viewports": [
+    { "name": "desktop", "width": 1440, "height": 900 },
+    { "name": "laptop", "width": 1024, "height": 768 },
+    { "name": "tablet-landscape", "width": 820, "height": 1180 },
+    { "name": "tablet", "width": 768, "height": 1024 },
+    { "name": "phone", "width": 390, "height": 844 }
+  ],
+  "reflowWidth": 320,
+  "reflowHeight": 640
+}

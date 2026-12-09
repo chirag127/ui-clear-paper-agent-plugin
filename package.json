@@ -1,0 +1,27 @@
+{
+  "name": "ui-clear-paper-agent-plugin",
+  "version": "0.2.1",
+  "description": "ak-ui-clear-paper: Clear Paper WCAG 2.2 AAA theme lock, accessibility audit and browser-extension patterns for Claude Code.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=23.6"
+  },
+  "scripts": {
+    "tokens": "node src/gen-tokens.ts",
+    "check:tokens": "node src/gen-tokens.ts --check",
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check src skills tests .claude-plugin package.json tsconfig.json biome.json",
+    "test": "node --test --test-timeout=120000 tests/*.test.ts",
+    "validate": "claude plugin validate ."
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@biomejs/biome": "^2.6.10",
+    "@types/node": "26.6.11",
+    "playwright": "1.65.2",
+    "typescript": "7.0.2"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "ak-ui-clear-paper",
+  "version": "0.2.1",
+  "description": "Clear Paper WCAG 2.2 AAA theme lock, accessibility audit (axe AAA, 48px targets, SC 2.4.13 focus, APCA Lc>=75, width matrix, 320px walk), browser-extension patterns and ui-styler agent.",
+  "author": {
+    "name": "chirag127",
+    "url": "https://github.com/chirag127"
+  },
+  "homepage": "https://github.com/chirag127/ui-clear-paper-agent-plugin",
+  "repository": "https://github.com/chirag127/ui-clear-paper-agent-plugin",
+  "license": "MIT",
+  "keywords": ["clear-paper", "accessibility", "wcag-aaa", "design-system", "ui", "audit", "apca", "browser-extension"],
+  "engines": {
+    "claude-code": ">=2.1.331"
+  },
+  "userConfig": {
+    "clear_paper_dir": {
+      "type": "directory",
+      "title": "Local Clear Paper checkout",
+      "description": "Optional path to a local clone of chirag127/clear-paper. Leave empty to use the pinned jsDelivr CDN and bundled tokens reference.",
+      "default": ""
+    },
+    "waivers_file": {
+      "type": "string",
+      "title": "Default audit waivers file",
+      "description": "Relative or absolute path to a JSON waivers file for clear-paper-audit.",
+      "default": ".clear-paper-waivers.json"
+    }
+  }
+}
